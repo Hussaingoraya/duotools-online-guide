@@ -1,0 +1,34 @@
+{
+  "name": "duotools-online-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency local MCP server providing deterministic percentage, US Navy body fat, image aspect-ratio/compression budget, PDF sheet planning, and unit conversion calculators from DuoTools Online.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "duotools-online-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/server.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "calculators",
+    "percentage-calculator",
+    "body-fat-calculator",
+    "image-tools",
+    "pdf-tools",
+    "duotools"
+  ],
+  "homepage": "https://duotools.online/en/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hussaingoraya/duotools-online-guide.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
